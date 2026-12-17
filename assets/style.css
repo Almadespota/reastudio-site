@@ -198,7 +198,7 @@ section.pcard.pcontact{overflow:hidden;padding-top:28px}
 section.pcard.pcontact::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:var(--spectrum)}
 section.pcard.pcontact p{margin:6px 0 14px}
 article[data-l]{scroll-margin-top:84px}
-article + article{margin-top:72px}
+html:not([data-lang]) article + article{margin-top:72px}
 @media (max-width:880px){
   .policy-grid{grid-template-columns:1fr;margin-top:24px}
   .toc{display:none}
