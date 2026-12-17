@@ -4,6 +4,7 @@ Website of **REA (Romero Entertainment Applications Studio)** and the REA IPTV p
 
 - `index.html` — studio page (EN + ES, with an ENG / ESP switch)
 - `privacy/rea-iptv/` — REA IPTV privacy policy (EN + ES), same look as the home page (top bar with ENG/ESP, one card per section, contents list on wide screens). Same text as the in-app policy (`policy.xml`, Pro version); only the layout changes.
+- `demo/rea-iptv-demo.m3u` — REA IPTV demo playlist for Play reviewers and testers: only Blender Foundation open films (CC BY 3.0), linked from download.blender.org; credits in `demo/README.md`
 - `assets/style.css` — look of both pages: the spectrum palette and layout of the REA Studio landing page in `rea-studio-os` (`departments/03-marketing/website/`), redesign of 2026-12-17
 - `assets/fonts/` — Montserrat and Inter, self-hosted (SIL Open Font License, files included)
 - `assets/icons/rea-iptv.svg` — REA IPTV family icon from the same landing page; `favicon.svg` and `assets/logo-tile.svg` stay the approved Concept B tile (G-004)
