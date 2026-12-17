@@ -1,7 +1,8 @@
 #EXTM3U
 # REA IPTV demo playlist for app reviewers and testers.
 # Only openly licensed films by the Blender Foundation, streamed unaltered from
-# the Blender Foundation's own download server (download.blender.org).
+# public copies: the Kodi demo files (mirrors.mit.edu), the Internet Archive
+# (archive.org) and the Blender Foundation's own server (download.blender.org).
 # REA IPTV provides no content; this list only lets reviewers test the player.
 #
 # Credits and licences (Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/):
@@ -10,8 +11,8 @@
 # Tears of Steel (2012): (CC) Blender Foundation / www.tearsofsteel.org
 # Contact: edu131278@gmail.com
 #EXTINF:-1 group-title="REA Demo: open films (CC BY)",Big Buck Bunny (2008)
-https://download.blender.org/peach/bigbuckbunny_movies/big_buck_bunny_720p_h264.mov
+https://mirrors.mit.edu/kodi/demo-files/BBB/bbb_sunflower_1080p_30fps_normal.mp4
 #EXTINF:-1 group-title="REA Demo: open films (CC BY)",Sintel (2010)
-https://download.blender.org/durian/movies/sintel-2048-surround.mp4
+https://archive.org/download/Sintel/sintel-2048-stereo.mp4
 #EXTINF:-1 group-title="REA Demo: open films (CC BY)",Tears of Steel (2012)
 https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
