@@ -5,87 +5,175 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>REA IPTV: Privacy policy · Política de privacidad</title>
 <meta name="description" content="Privacy policy for REA IPTV, by REA (Romero Entertainment Applications Studio).">
+<meta name="theme-color" content="#0B0E17">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/style.css?v=20261217">
+<link rel="preload" href="../../assets/fonts/montserrat-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css?v=20261217b">
+<script>
+/* Language switch: English or Spanish. First-party, stores nothing. */
+(function(){
+  var h=location.hash, nav=(navigator.language||"en").toLowerCase();
+  var lang=(h==="#es"||h.indexOf("#es-")===0)?"es":(h==="#en"||h.indexOf("#en-")===0)?"en":(nav.indexOf("es")===0?"es":"en");
+  document.documentElement.setAttribute("data-lang",lang);
+  document.documentElement.lang=lang;
+})();
+</script>
 </head>
-<body>
+<body class="policy">
 <header class="site"><div class="wrap">
-  <a class="brand" href="../../">REA<small>Romero Entertainment Applications Studio</small></a>
-  <nav><a href="#en">English</a><a href="#es">Español</a></nav>
+  <a class="brand" href="../../" aria-label="REA (Romero Entertainment Applications Studio)">REA<small>Romero Entertainment Applications Studio</small></a>
+  <nav aria-label="Main">
+    <a class="navlink" href="../../#apps">Apps</a>
+    <a class="navlink" href="../../#contact"><span data-l="en">Contact</span><span data-l="es">Contacto</span></a>
+    <div class="langsw" role="group" aria-label="Language · Idioma">
+      <button type="button" data-set="en" aria-pressed="true">ENG</button>
+      <button type="button" data-set="es" aria-pressed="false">ESP</button>
+    </div>
+  </nav>
 </div></header>
 
 <main class="wrap">
-<article id="en">
-  <div class="hero" style="padding-bottom:12px">
-    <h1>REA IPTV: Privacy policy</h1>
+<article id="en" data-l="en">
+  <div class="policy-hero">
+    <span class="eyebrow"><img src="../../assets/icons/rea-iptv.svg" alt="" width="28" height="28">REA IPTV</span>
+    <h1>REA IPTV: <span class="spec">Privacy policy</span></h1>
     <p class="meta">Effective date: 17 December 2026 · Developer: Eduardo Romero, REA (Romero Entertainment Applications Studio) · Contact: <a href="mailto:edu131278@gmail.com">edu131278@gmail.com</a></p>
     <p class="lang"><a href="#es">Leer en español</a></p>
   </div>
-
-  <h2>About this app</h2>
-  <p>REA IPTV is a media player. It does not provide, sell or host any TV channels, films, series or other content. You add your own service by entering a server address or playlist URL and, if your service needs them, a username and password.</p>
-
-  <h2>What the app stores, and where</h2>
-  <p>Your service details (server or playlist address, username, password, profile name), your favourites and watch history, and your settings. All of it stays only on your device. Service details, favourites and history are encrypted with a key held in the Android Keystore. App data is excluded from Android device backups.</p>
-
-  <h2>What leaves your device</h2>
-  <p>When you sign in, browse or play, the app connects only to the server or playlist address you entered, and to a TV guide (XMLTV) address if your playlist names one or you enter one in Settings. It sends your username and password to that server only so it can sign you in, and it requests channel lists, programme guides, images and video streams from it. That server is run by your service provider, not by REA, and your provider's own privacy policy applies to what it receives. Some providers use unencrypted HTTP connections; in that case data sent to the provider is not encrypted in transit.</p>
-
-  <h2>Buying REA IPTV Pro</h2>
-  <p>Pro is an optional one-time purchase. In the Google Play version, Google Play handles the payment, and the app asks Google Play whether you own Pro. In versions from other stores, you pay on the website of Polar (polar.sh), REA's payment provider, and get a Pro key by email. When you enter the key, the app sends Polar the key, your device's make and model, and the app version, so the key can be activated on that device (up to 5 devices). After that, the app checks the key with Polar every few days when you are online. Google Play and Polar process your payment under their own privacy policies; REA never sees your card details. As the seller, REA gets a record of each purchase from them (for Polar purchases this includes the email address you paid with) and uses it only for the sale, support, refunds and legal duties.</p>
-
-  <h2>What REA does not do</h2>
-  <p>Apart from the purchase record above, REA does not collect, receive or store any of your data. The app talks to no REA server, and apart from Pro purchases and key checks it talks only to your service. There is no analytics, advertising, tracking, crash reporting or third-party SDK that collects data. There are no REA accounts.</p>
-
-  <h2>Deleting your data</h2>
-  <p>In Settings, delete a profile or use "Clear watch history", or uninstall the app. App data is only on your device, so this removes it completely. To free a Pro key for another device first, use "Remove Pro from this device" in Settings. If you bought Pro and want REA to delete your purchase record, write to the contact address below; REA will delete it unless the law requires keeping it.</p>
-
-  <h2>Children</h2>
-  <p>The app is not directed at children.</p>
-
-  <h2>Changes</h2>
-  <p>If this policy changes, we will update it in the app and on this page, together with the effective date.</p>
-
-  <h2>Contact</h2>
-  <p><a href="mailto:edu131278@gmail.com">edu131278@gmail.com</a></p>
+  <div class="policy-grid">
+    <nav class="toc glass" aria-label="Contents">
+      <a href="#en-1">About this app</a>
+      <a href="#en-2">What the app stores, and where</a>
+      <a href="#en-3">What leaves your device</a>
+      <a href="#en-4">Buying REA IPTV Pro</a>
+      <a href="#en-5">What REA does not do</a>
+      <a href="#en-6">Deleting your data</a>
+      <a href="#en-7">Children</a>
+      <a href="#en-8">Changes</a>
+      <a href="#en-9">Contact</a>
+    </nav>
+    <div class="policy-cards">
+      <section class="glass pcard" id="en-1">
+        <h2>About this app</h2>
+        <p>REA IPTV is a media player. It does not provide, sell or host any TV channels, films, series or other content. You add your own service by entering a server address or playlist URL and, if your service needs them, a username and password.</p>
+      </section>
+      <section class="glass pcard" id="en-2">
+        <h2>What the app stores, and where</h2>
+        <p>Your service details (server or playlist address, username, password, profile name), your favourites and watch history, and your settings. All of it stays only on your device. Service details, favourites and history are encrypted with a key held in the Android Keystore. App data is excluded from Android device backups.</p>
+      </section>
+      <section class="glass pcard" id="en-3">
+        <h2>What leaves your device</h2>
+        <p>When you sign in, browse or play, the app connects only to the server or playlist address you entered, and to a TV guide (XMLTV) address if your playlist names one or you enter one in Settings. It sends your username and password to that server only so it can sign you in, and it requests channel lists, programme guides, images and video streams from it. That server is run by your service provider, not by REA, and your provider's own privacy policy applies to what it receives. Some providers use unencrypted HTTP connections; in that case data sent to the provider is not encrypted in transit.</p>
+      </section>
+      <section class="glass pcard" id="en-4">
+        <h2>Buying REA IPTV Pro</h2>
+        <p>Pro is an optional one-time purchase. In the Google Play version, Google Play handles the payment, and the app asks Google Play whether you own Pro. In versions from other stores, you pay on the website of Polar (polar.sh), REA's payment provider, and get a Pro key by email. When you enter the key, the app sends Polar the key, your device's make and model, and the app version, so the key can be activated on that device (up to 5 devices). After that, the app checks the key with Polar every few days when you are online. Google Play and Polar process your payment under their own privacy policies; REA never sees your card details. As the seller, REA gets a record of each purchase from them (for Polar purchases this includes the email address you paid with) and uses it only for the sale, support, refunds and legal duties.</p>
+      </section>
+      <section class="glass pcard" id="en-5">
+        <h2>What REA does not do</h2>
+        <p>Apart from the purchase record above, REA does not collect, receive or store any of your data. The app talks to no REA server, and apart from Pro purchases and key checks it talks only to your service. There is no analytics, advertising, tracking, crash reporting or third-party SDK that collects data. There are no REA accounts.</p>
+      </section>
+      <section class="glass pcard" id="en-6">
+        <h2>Deleting your data</h2>
+        <p>In Settings, delete a profile or use "Clear watch history", or uninstall the app. App data is only on your device, so this removes it completely. To free a Pro key for another device first, use "Remove Pro from this device" in Settings. If you bought Pro and want REA to delete your purchase record, write to the contact address below; REA will delete it unless the law requires keeping it.</p>
+      </section>
+      <section class="glass pcard" id="en-7">
+        <h2>Children</h2>
+        <p>The app is not directed at children.</p>
+      </section>
+      <section class="glass pcard" id="en-8">
+        <h2>Changes</h2>
+        <p>If this policy changes, we will update it in the app and on this page, together with the effective date.</p>
+      </section>
+      <section class="glass pcard pcontact" id="en-9">
+        <h2>Contact</h2>
+        <p><a class="btn primary" href="mailto:edu131278@gmail.com">edu131278@gmail.com</a></p>
+      </section>
+    </div>
+  </div>
 </article>
 
-<article id="es" lang="es">
-  <div class="hero" style="padding-bottom:12px">
-    <h1>REA IPTV: Política de privacidad</h1>
+<article id="es" data-l="es" lang="es">
+  <div class="policy-hero">
+    <span class="eyebrow"><img src="../../assets/icons/rea-iptv.svg" alt="" width="28" height="28">REA IPTV</span>
+    <h1>REA IPTV: <span class="spec">Política de privacidad</span></h1>
     <p class="meta">Fecha de vigencia: 17 de diciembre de 2026 · Desarrollador: Eduardo Romero, REA (Romero Entertainment Applications Studio) · Contacto: <a href="mailto:edu131278@gmail.com">edu131278@gmail.com</a></p>
     <p class="lang"><a href="#en">Read in English</a></p>
   </div>
-
-  <h2>Acerca de esta app</h2>
-  <p>REA IPTV es un reproductor multimedia. No ofrece, vende ni aloja canales, películas, series ni ningún otro contenido. Tú agregas tu propio servicio ingresando una dirección de servidor o de lista y, si tu servicio lo pide, un usuario y contraseña.</p>
-
-  <h2>Qué guarda la app y dónde</h2>
-  <p>Los datos de tu servicio (dirección del servidor o lista, usuario, contraseña, nombre del perfil), tus favoritos e historial de reproducción y tus ajustes. Todo se queda solo en tu dispositivo. Los datos del servicio, los favoritos y el historial se cifran con una clave del Android Keystore. Los datos de la app no se incluyen en las copias de seguridad del dispositivo.</p>
-
-  <h2>Qué sale de tu dispositivo</h2>
-  <p>Cuando inicias sesión, navegas o reproduces, la app se conecta solo al servidor o lista que ingresaste, y a una dirección de guía de TV (XMLTV) si tu lista indica una o la ingresas en Ajustes. Envía tu usuario y contraseña únicamente a ese servidor para iniciar sesión, y le solicita listas de canales, guías de programación, imágenes y video. Ese servidor lo opera tu proveedor, no REA, y a lo que recibe se aplica la política de privacidad del proveedor. Algunos proveedores usan conexiones HTTP sin cifrar; en ese caso los datos enviados al proveedor no viajan cifrados.</p>
-
-  <h2>Comprar REA IPTV Pro</h2>
-  <p>Pro es una compra opcional de un solo pago. En la versión de Google Play, Google Play gestiona el pago y la app le consulta a Google Play si tienes Pro. En las versiones de otras tiendas, pagas en el sitio de Polar (polar.sh), el proveedor de pagos de REA, y recibes una clave Pro por correo. Cuando ingresas la clave, la app le envía a Polar la clave, la marca y el modelo de tu dispositivo y la versión de la app, para activar la clave en ese dispositivo (hasta 5 dispositivos). Después, la app verifica la clave con Polar cada pocos días cuando tienes conexión. Google Play y Polar procesan tu pago según sus propias políticas de privacidad; REA nunca ve los datos de tu tarjeta. Como vendedor, REA recibe de ellos un registro de cada compra (en las compras con Polar incluye el correo con el que pagaste) y lo usa solo para la venta, el soporte, los reembolsos y las obligaciones legales.</p>
-
-  <h2>Lo que REA no hace</h2>
-  <p>Aparte del registro de compra indicado arriba, REA no recopila, recibe ni guarda tus datos. La app no se comunica con ningún servidor de REA y, salvo para comprar Pro y verificar la clave, solo se conecta a tu servicio. No hay analítica, publicidad, rastreo, informes de fallos ni SDK de terceros que recopilen datos. No hay cuentas de REA.</p>
-
-  <h2>Borrar tus datos</h2>
-  <p>En Ajustes elimina un perfil, usa "Borrar historial" o desinstala la app. Los datos de la app están solo en tu dispositivo, así que esto los elimina por completo. Para liberar antes la clave Pro para otro dispositivo, usa "Quitar Pro de este equipo" en Ajustes. Si compraste Pro y quieres que REA borre tu registro de compra, escribe a la dirección de contacto de abajo; REA lo borrará salvo que la ley obligue a conservarlo.</p>
-
-  <h2>Menores</h2>
-  <p>La app no está dirigida a menores.</p>
-
-  <h2>Cambios</h2>
-  <p>Si esta política cambia, la actualizaremos en la app y en esta página, junto con la fecha de vigencia.</p>
-
-  <h2>Contacto</h2>
-  <p><a href="mailto:edu131278@gmail.com">edu131278@gmail.com</a></p>
+  <div class="policy-grid">
+    <nav class="toc glass" aria-label="Contenido">
+      <a href="#es-1">Acerca de esta app</a>
+      <a href="#es-2">Qué guarda la app y dónde</a>
+      <a href="#es-3">Qué sale de tu dispositivo</a>
+      <a href="#es-4">Comprar REA IPTV Pro</a>
+      <a href="#es-5">Lo que REA no hace</a>
+      <a href="#es-6">Borrar tus datos</a>
+      <a href="#es-7">Menores</a>
+      <a href="#es-8">Cambios</a>
+      <a href="#es-9">Contacto</a>
+    </nav>
+    <div class="policy-cards">
+      <section class="glass pcard" id="es-1">
+        <h2>Acerca de esta app</h2>
+        <p>REA IPTV es un reproductor multimedia. No ofrece, vende ni aloja canales, películas, series ni ningún otro contenido. Tú agregas tu propio servicio ingresando una dirección de servidor o de lista y, si tu servicio lo pide, un usuario y contraseña.</p>
+      </section>
+      <section class="glass pcard" id="es-2">
+        <h2>Qué guarda la app y dónde</h2>
+        <p>Los datos de tu servicio (dirección del servidor o lista, usuario, contraseña, nombre del perfil), tus favoritos e historial de reproducción y tus ajustes. Todo se queda solo en tu dispositivo. Los datos del servicio, los favoritos y el historial se cifran con una clave del Android Keystore. Los datos de la app no se incluyen en las copias de seguridad del dispositivo.</p>
+      </section>
+      <section class="glass pcard" id="es-3">
+        <h2>Qué sale de tu dispositivo</h2>
+        <p>Cuando inicias sesión, navegas o reproduces, la app se conecta solo al servidor o lista que ingresaste, y a una dirección de guía de TV (XMLTV) si tu lista indica una o la ingresas en Ajustes. Envía tu usuario y contraseña únicamente a ese servidor para iniciar sesión, y le solicita listas de canales, guías de programación, imágenes y video. Ese servidor lo opera tu proveedor, no REA, y a lo que recibe se aplica la política de privacidad del proveedor. Algunos proveedores usan conexiones HTTP sin cifrar; en ese caso los datos enviados al proveedor no viajan cifrados.</p>
+      </section>
+      <section class="glass pcard" id="es-4">
+        <h2>Comprar REA IPTV Pro</h2>
+        <p>Pro es una compra opcional de un solo pago. En la versión de Google Play, Google Play gestiona el pago y la app le consulta a Google Play si tienes Pro. En las versiones de otras tiendas, pagas en el sitio de Polar (polar.sh), el proveedor de pagos de REA, y recibes una clave Pro por correo. Cuando ingresas la clave, la app le envía a Polar la clave, la marca y el modelo de tu dispositivo y la versión de la app, para activar la clave en ese dispositivo (hasta 5 dispositivos). Después, la app verifica la clave con Polar cada pocos días cuando tienes conexión. Google Play y Polar procesan tu pago según sus propias políticas de privacidad; REA nunca ve los datos de tu tarjeta. Como vendedor, REA recibe de ellos un registro de cada compra (en las compras con Polar incluye el correo con el que pagaste) y lo usa solo para la venta, el soporte, los reembolsos y las obligaciones legales.</p>
+      </section>
+      <section class="glass pcard" id="es-5">
+        <h2>Lo que REA no hace</h2>
+        <p>Aparte del registro de compra indicado arriba, REA no recopila, recibe ni guarda tus datos. La app no se comunica con ningún servidor de REA y, salvo para comprar Pro y verificar la clave, solo se conecta a tu servicio. No hay analítica, publicidad, rastreo, informes de fallos ni SDK de terceros que recopilen datos. No hay cuentas de REA.</p>
+      </section>
+      <section class="glass pcard" id="es-6">
+        <h2>Borrar tus datos</h2>
+        <p>En Ajustes elimina un perfil, usa "Borrar historial" o desinstala la app. Los datos de la app están solo en tu dispositivo, así que esto los elimina por completo. Para liberar antes la clave Pro para otro dispositivo, usa "Quitar Pro de este equipo" en Ajustes. Si compraste Pro y quieres que REA borre tu registro de compra, escribe a la dirección de contacto de abajo; REA lo borrará salvo que la ley obligue a conservarlo.</p>
+      </section>
+      <section class="glass pcard" id="es-7">
+        <h2>Menores</h2>
+        <p>La app no está dirigida a menores.</p>
+      </section>
+      <section class="glass pcard" id="es-8">
+        <h2>Cambios</h2>
+        <p>Si esta política cambia, la actualizaremos en la app y en esta página, junto con la fecha de vigencia.</p>
+      </section>
+      <section class="glass pcard pcontact" id="es-9">
+        <h2>Contacto</h2>
+        <p><a class="btn primary" href="mailto:edu131278@gmail.com">edu131278@gmail.com</a></p>
+      </section>
+    </div>
+  </div>
 </article>
 </main>
 
-<footer><div class="wrap">© 2026 Eduardo Romero, REA (Romero Entertainment Applications Studio) · <a href="../../">Home · Inicio</a></div></footer>
+<footer><div class="wrap">
+  <span>© 2026 Eduardo Romero, REA (Romero Entertainment Applications Studio)</span>
+  <nav aria-label="Site">
+    <a data-l="en" href="../../">Home</a>
+    <a data-l="es" href="../../#es">Inicio</a>
+    <a href="../../#apps">Apps</a>
+  </nav>
+</div></footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btns=document.querySelectorAll(".langsw button");
+  function set(l){
+    root.setAttribute("data-lang",l); root.lang=l;
+    for(var i=0;i<btns.length;i++){btns[i].setAttribute("aria-pressed",btns[i].getAttribute("data-set")===l?"true":"false");}
+  }
+  for(var i=0;i<btns.length;i++){btns[i].addEventListener("click",function(){set(this.getAttribute("data-set"));window.scrollTo(0,0);});}
+  window.addEventListener("hashchange",function(){var h=location.hash;if(h==="#es"||h.indexOf("#es-")===0)set("es");else if(h==="#en"||h.indexOf("#en-")===0)set("en");});
+  set(root.getAttribute("data-lang")||"en");
+})();
+</script>
 </body>
 </html>

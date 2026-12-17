@@ -174,21 +174,39 @@ footer nav{display:flex;flex-wrap:wrap;gap:20px}
 footer a{color:var(--silver)}
 footer a:hover{color:var(--ice)}
 
-/* ===== Privacy policy page (same markup and wording as before, new look) ===== */
-main > article{
-  max-width:820px;margin:40px auto 0;padding:8px 34px 30px;position:relative;overflow:hidden;
-  background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015)),var(--slate);
-  border:1px solid rgba(255,255,255,.08);border-top-color:var(--edge);border-left-color:var(--edge);
-  border-radius:22px;scroll-margin-top:90px;
+/* ===== Privacy policy page (same wording as before, same look as the home page) ===== */
+body.policy main{padding-bottom:8px}
+.policy-hero{padding:64px 0 10px;max-width:820px}
+.policy-hero .eyebrow img{width:28px;height:28px;border-radius:8px;order:-1}
+.policy-hero .eyebrow::before{display:none}
+.policy-hero h1{font-size:clamp(32px,5vw,56px);font-weight:900;margin:16px 0 16px}
+.policy-hero .meta{color:var(--silver);font-size:16px;margin:0 0 18px;max-width:720px}
+.policy-hero .lang{margin:0}
+.policy-hero .lang a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--edge);background:rgba(255,255,255,.06);color:var(--ice);text-decoration:none;font-weight:600;font-size:14px}
+.policy-hero .lang a:hover{background:rgba(255,255,255,.12)}
+.policy-grid{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start;margin-top:36px}
+.toc{position:sticky;top:96px;display:flex;flex-direction:column;gap:2px;padding:14px;overflow:hidden}
+.toc::before{content:"";display:block;height:3px;margin:-14px -14px 10px;background:var(--spectrum)}
+.toc a{display:block;padding:8px 12px;border-radius:10px;color:var(--silver);text-decoration:none;font-size:14px;font-weight:500;line-height:1.35}
+.toc a:hover{color:var(--ice);background:rgba(255,255,255,.06)}
+.policy-cards{display:flex;flex-direction:column;gap:16px}
+section.pcard{padding:24px 28px 14px;position:relative;scroll-margin-top:96px}
+section.pcard h2{font-size:20px;font-weight:800;margin:0 0 10px;padding-left:16px;position:relative}
+section.pcard h2::before{content:"";position:absolute;left:0;top:.2em;bottom:.2em;width:4px;border-radius:4px;background:var(--spectrum-v,linear-gradient(180deg,#FF3B30,#FF8C00,#00E676,#00B0FF,#2979FF,#9D00FF))}
+section.pcard p{color:#D5DBE7;margin:0 0 12px;line-height:1.7}
+section.pcard.pcontact{overflow:hidden;padding-top:28px}
+section.pcard.pcontact::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:var(--spectrum)}
+section.pcard.pcontact p{margin:6px 0 14px}
+article[data-l]{scroll-margin-top:84px}
+article + article{margin-top:72px}
+@media (max-width:880px){
+  .policy-grid{grid-template-columns:1fr;margin-top:24px}
+  .toc{display:none}
 }
-main > article::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:var(--spectrum)}
-main > article .hero{padding:32px 0 12px!important}
-main > article h1{font-size:clamp(28px,4.4vw,42px);font-weight:900;margin:0 0 14px}
-main > article h2{font-size:20px;font-weight:800;margin:30px 0 8px}
-main > article p{color:#D5DBE7;margin:0 0 12px}
-main > article .meta{color:var(--silver);font-size:.95rem}
-main > article .lang a{display:inline-block;padding:6px 14px;border-radius:999px;border:1px solid var(--edge);text-decoration:none;font-weight:600;font-size:14px}
-@media (max-width:560px){main > article{padding:4px 20px 22px;border-radius:18px}}
+@media (max-width:560px){
+  .policy-hero{padding-top:40px}
+  section.pcard{padding:20px 20px 10px;border-radius:18px}
+}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
