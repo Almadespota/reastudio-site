@@ -5,49 +5,135 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>REA (Romero Entertainment Applications Studio)</title>
 <meta name="description" content="REA (Romero Entertainment Applications Studio) makes practical Android apps for everyday life.">
+<meta name="theme-color" content="#0B0E17">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/montserrat-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
+<script>
+/* Language switch: English or Spanish. First-party, stores nothing. */
+(function(){
+  var h=location.hash, nav=(navigator.language||"en").toLowerCase();
+  var lang=(h==="#es")?"es":(h==="#en")?"en":(nav.indexOf("es")===0?"es":"en");
+  document.documentElement.setAttribute("data-lang",lang);
+  document.documentElement.lang=lang;
+})();
+</script>
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <img src="assets/logo-tile.svg" alt="">
-  <a class="brand" href="./">REA<small>Romero Entertainment Applications Studio</small></a>
-  <nav><a href="#apps">Apps</a><a href="#es">Español</a><a href="#contact">Contact</a></nav>
+  <a class="brand" href="./" aria-label="REA (Romero Entertainment Applications Studio)">REA<small>Romero Entertainment Applications Studio</small></a>
+  <nav aria-label="Main">
+    <a class="navlink" href="#apps">Apps</a>
+    <a class="navlink" href="#contact"><span data-l="en">Contact</span><span data-l="es">Contacto</span></a>
+    <div class="langsw" role="group" aria-label="Language · Idioma">
+      <button type="button" data-set="en" aria-pressed="true">ENG</button>
+      <button type="button" data-set="es" aria-pressed="false">ESP</button>
+    </div>
+  </nav>
 </div></header>
 
-<main class="wrap">
-  <div class="hero">
-    <h1>Useful apps and easy fun, made with care.</h1>
-    <p class="lead">REA (Romero Entertainment Applications Studio) makes practical Android apps for everyday life: fast to open, clear to use, and honest about your data.</p>
-  </div>
+<main>
+  <span id="en"></span><span id="es"></span>
 
-  <section id="apps">
-    <h2>Apps</h2>
-    <div class="card">
-      <h3 style="margin-top:0">REA IPTV <span class="badge">Coming soon</span></h3>
-      <p>A media player for Android phones and TVs. You add the IPTV service you already have the right to use; REA IPTV does not include or provide any channels, films or series.</p>
-      <p><a href="privacy/rea-iptv/">Privacy policy</a></p>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow"><span data-l="en">Android apps</span><span data-l="es">Apps para Android</span></span>
+        <h1 data-l="en">Useful apps and easy fun, <span class="spec">made with care.</span></h1>
+        <h1 data-l="es" lang="es">Apps útiles y diversión fácil, <span class="spec">hechas con cuidado.</span></h1>
+        <p class="lead" data-l="en">REA (Romero Entertainment Applications Studio) makes practical Android apps for everyday life: fast to open, clear to use, and honest about your data.</p>
+        <p class="lead" data-l="es" lang="es"><strong>REA (Romero Entertainment Applications Studio)</strong> crea apps prácticas para Android: rápidas de abrir, fáciles de usar y honestas con tus datos.</p>
+        <div class="actions">
+          <a class="btn primary" href="#apps"><span data-l="en">See our apps</span><span data-l="es">Mira nuestras apps</span></a>
+          <a class="btn" href="#contact"><span data-l="en">Contact</span><span data-l="es">Contacto</span></a>
+        </div>
+        <span class="pill"><span data-l="en">REA IPTV · Coming soon</span><span data-l="es">REA IPTV · Próximamente</span></span>
+      </div>
+      <div class="stage" aria-hidden="true">
+        <div class="glow g1"></div><div class="glow g2"></div>
+        <img src="assets/icons/rea-iptv.svg" width="512" height="512" alt="">
+      </div>
     </div>
   </section>
 
-  <section id="es" lang="es">
-    <h2>En español</h2>
-    <p><strong>REA (Romero Entertainment Applications Studio)</strong> crea apps prácticas para Android: rápidas de abrir, fáciles de usar y honestas con tus datos.</p>
-    <div class="card">
-      <h3 style="margin-top:0">REA IPTV <span class="badge">Próximamente</span></h3>
-      <p>Un reproductor multimedia para teléfonos y televisores Android. Tú agregas el servicio de IPTV al que ya tienes derecho; REA IPTV no incluye ni ofrece canales, películas ni series.</p>
-      <p><a href="privacy/rea-iptv/#es">Política de privacidad</a></p>
+  <section id="promise" style="padding-top:72px">
+    <div class="wrap">
+      <span class="eyebrow"><span data-l="en">Our promise</span><span data-l="es">Nuestra promesa</span></span>
+      <div class="pillars">
+        <article class="glass pillar">
+          <div class="dot" style="background:rgba(255,140,0,.14)"><svg viewBox="0 0 24 24" fill="none" stroke="#FF8C00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+          <h3><span data-l="en">Fast to open</span><span data-l="es">Rápidas de abrir</span></h3>
+        </article>
+        <article class="glass pillar">
+          <div class="dot" style="background:rgba(0,176,255,.14)"><svg viewBox="0 0 24 24" fill="none" stroke="#00B0FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></div>
+          <h3><span data-l="en">Clear to use</span><span data-l="es">Fáciles de usar</span></h3>
+        </article>
+        <article class="glass pillar">
+          <div class="dot" style="background:rgba(0,230,118,.14)"><svg viewBox="0 0 24 24" fill="none" stroke="#00E676" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><rect x="9" y="11" width="6" height="5" rx="1"/><path d="M10 11V9.5a2 2 0 0 1 4 0V11"/></svg></div>
+          <h3><span data-l="en">Honest about your data</span><span data-l="es">Honestas con tus datos</span></h3>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="apps">
+    <div class="wrap">
+      <span class="eyebrow">Apps</span>
+      <h2><span data-l="en">Our apps</span><span data-l="es">Nuestras apps</span></h2>
+      <article class="glass product">
+        <div class="visual"><img src="assets/icons/rea-iptv.svg" width="512" height="512" alt="REA IPTV"></div>
+        <div class="info">
+          <span class="tag soon"><span data-l="en">Coming soon</span><span data-l="es">Próximamente</span></span>
+          <h3>REA IPTV</h3>
+          <p class="desc" data-l="en">A media player for Android phones and TVs. You add the IPTV service you already have the right to use; REA IPTV does not include or provide any channels, films or series.</p>
+          <p class="desc" data-l="es" lang="es">Un reproductor multimedia para teléfonos y televisores Android. Tú agregas el servicio de IPTV al que ya tienes derecho; REA IPTV no incluye ni ofrece canales, películas ni series.</p>
+          <div class="actions">
+            <a class="btn" data-l="en" href="privacy/rea-iptv/">Privacy policy</a>
+            <a class="btn" data-l="es" lang="es" href="privacy/rea-iptv/#es">Política de privacidad</a>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
   <section id="contact">
-    <h2>Contact · Contacto</h2>
-    <p><a href="mailto:edu131278@gmail.com">edu131278@gmail.com</a></p>
-    <p>Support · Soporte: <a href="mailto:edu131278+rea.support@gmail.com">edu131278+rea.support@gmail.com</a></p>
-    <p>Sales · Ventas: <a href="mailto:edu131278+rea.sales@gmail.com">edu131278+rea.sales@gmail.com</a></p>
+    <div class="wrap">
+      <div class="glass contact">
+        <h3><span data-l="en">Contact</span><span data-l="es">Contacto</span></h3>
+        <div class="contact-mail">
+          <a class="btn primary" href="mailto:edu131278@gmail.com">edu131278@gmail.com</a>
+          <a class="btn" href="mailto:edu131278+rea.support@gmail.com"><span data-l="en">Support:</span><span data-l="es">Soporte:</span>&nbsp;edu131278+rea.support@gmail.com</a>
+          <a class="btn" href="mailto:edu131278+rea.sales@gmail.com"><span data-l="en">Sales:</span><span data-l="es">Ventas:</span>&nbsp;edu131278+rea.sales@gmail.com</a>
+        </div>
+      </div>
+    </div>
   </section>
 </main>
 
-<footer><div class="wrap">© 2026 Eduardo Romero, REA (Romero Entertainment Applications Studio) · San José, Costa Rica</div></footer>
+<footer><div class="wrap">
+  <span>© 2026 Eduardo Romero, REA (Romero Entertainment Applications Studio) · San José, Costa Rica</span>
+  <nav aria-label="Legal">
+    <a data-l="en" href="privacy/rea-iptv/">REA IPTV privacy policy</a>
+    <a data-l="es" href="privacy/rea-iptv/#es">Política de privacidad de REA IPTV</a>
+  </nav>
+</div></footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btns=document.querySelectorAll(".langsw button");
+  var desc={
+    en:"REA (Romero Entertainment Applications Studio) makes practical Android apps for everyday life.",
+    es:"REA (Romero Entertainment Applications Studio) crea apps prácticas para Android."
+  };
+  function set(l){
+    root.setAttribute("data-lang",l); root.lang=l;
+    document.querySelector('meta[name="description"]').setAttribute("content",desc[l]);
+    for(var i=0;i<btns.length;i++){btns[i].setAttribute("aria-pressed",btns[i].getAttribute("data-set")===l?"true":"false");}
+  }
+  for(var i=0;i<btns.length;i++){btns[i].addEventListener("click",function(){set(this.getAttribute("data-set"));});}
+  window.addEventListener("hashchange",function(){if(location.hash==="#es")set("es");else if(location.hash==="#en")set("en");});
+  set(root.getAttribute("data-lang")||"en");
+})();
+</script>
 </body>
 </html>
